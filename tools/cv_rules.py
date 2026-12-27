@@ -16,7 +16,7 @@ from datetime import date
 _UNIT = r"(?:%|x|k|m|bn|mln|hours?|hrs?|h|days?|weeks?|months?|min(?:ute)?s?|sec(?:ond)?s?|points?|pp|eur|usd|gbp|pln|chf|€|\$|£)"
 _RESULT_PATTERNS = [
     r"\d+(?:[.,]\d+)?\s?%",                                                        # 27%, -67 %
-    r"[€$£]\s?\d[\d.,]*\s?(?:k|m|bn|mln)?\b",                                      # €300k, $1.2m
+    r"[€$£]\s?\d[\d.,]*\s?(?:k|m|bn|mln)?\b",                                      # €250k, $1.2m
     r"\b\d[\d.,]*\s?(?:k|m|bn|mln)?\s?(?:eur|usd|gbp|pln|chf|sek|dkk|nok|czk|ron)\b",
     r"\b\d+(?:[.,]\d+)?\s?x\b",                                                    # 3x faster
     r"\bfrom\s+[~≈]?\d[\d.,]*\+?(?:\s*\S+){0,3}?\s+to\s+[~≈]?\d",                 # from ~120 to ~35

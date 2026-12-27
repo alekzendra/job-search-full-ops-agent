@@ -277,7 +277,7 @@ Write the results to `integrations.*.status` and `last_checked_at`.
 
 | Integration | Required | Check (cheap, read-only) | If missing |
 |---|---|---|---|
-| **Firecrawl** | Yes | `firecrawl_search` with a neutral query (`"product manager" site:eurojobs.com`, `limit: 1`). | README *Prerequisites → Firecrawl*. Searching can't run without it. Stop here and offer to resume later. |
+| **Firecrawl** | Yes | `firecrawl_search` with a neutral query (`"product manager" site:eurojobs.com`, `limit: 1`). | `docs/SETUP.md` *Prerequisites → Firecrawl*. Searching can't run without it. Stop here and offer to resume later. |
 | **Apify** | Recommended for LinkedIn | `fetch-actor-details` for `curious_coder/linkedin-jobs-scraper` (no run, no cost). | Explain: *"LinkedIn is the biggest job source. Through Apify I get structured LinkedIn jobs with date and location filters, for about $0.002 per job. Apify's free plan includes a small monthly credit. Without Apify I search LinkedIn through Firecrawl, which finds fewer jobs and less precise locations."* If they decline, set `apify.mode: "disabled"`. |
 | **Google Drive / Sheets** | If `tracking.storage` is `google_sheets` | `search_files` for the folder name in `integrations.google.drive.root_folder_name`. | Offer to connect it now, or switch to `tracking.storage: "chat"`. |
 | **Gmail** | If email is on | Confirm the Gmail tools are available. **Don't send anything.** | Offer to connect it now, or turn email off (results go to the chat). |

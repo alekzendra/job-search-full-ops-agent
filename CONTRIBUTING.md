@@ -75,7 +75,7 @@ European countries. Check with `firecrawl_find_tools` (free).
 - [ ] `.venv/bin/python -m unittest discover -s tests` passes
 - [ ] `tools/privacy_check.py` prints `Clean`
 - [ ] Examples and tests use fictional data only
-- [ ] Docs updated (`README.md`, `docs/board-tests.md`, or the skill files) where behaviour changed
+- [ ] Docs updated (`docs/SETUP.md`, `docs/board-tests.md`, or the skill files) where behaviour changed
 - [ ] For boards: live-test result and URL samples added
 
 ## Reporting bugs
